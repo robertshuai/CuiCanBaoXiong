@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Monochrome Chubby Goofy Gem Bear emblem for Android 13+ Themed Icons -->
+    <!-- Upright oblong ears -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,20 C37,20 39,23 39,27 L39,34 L31,34 L31,27 C31,23 32,20 34,20 Z M74,20 C76,20 77,23 77,27 L77,34 L69,34 L69,27 C69,23 71,20 74,20 Z" />
+    <!-- Crown -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,27 L46,19 L50,24 L54,17 L58,24 L62,19 L65,27 Z" />
+    <!-- Pear-shaped chubby bear head with cut-out eye patches & big happy open grin -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28 C41,28 33,36 30,49 C27,62 35,70 54,70 C73,70 81,62 78,49 C75,36 67,28 54,28 Z M46,35 A5,7 0 1,1 46,49 A5,7 0 1,1 46,35 Z M62,35 A5,7 0 1,1 62,49 A5,7 0 1,1 62,35 Z M41,56 L67,56 C65,66 43,66 41,56 Z" />
+    <!-- Multifaceted Diamond held below -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,73 L62,73 L68,80 L54,91 L40,80 Z" />
+</vector>

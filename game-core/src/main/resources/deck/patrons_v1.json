@@ -1,0 +1,107 @@
+[
+  {
+    "id": "P-01",
+    "name": "铁掌·布朗",
+    "title": "锻晶大匠熊",
+    "points": 3,
+    "requirement": {
+      "CRIMSON": 3,
+      "AZURE": 3,
+      "EMERALD": 3
+    }
+  },
+  {
+    "id": "P-02",
+    "name": "白浪·诺亚",
+    "title": "极地远航熊督",
+    "points": 3,
+    "requirement": {
+      "AZURE": 3,
+      "EMERALD": 3,
+      "VIOLET": 3
+    }
+  },
+  {
+    "id": "P-03",
+    "name": "滚滚·青筠",
+    "title": "翠竹秘苑宗师",
+    "points": 3,
+    "requirement": {
+      "EMERALD": 3,
+      "VIOLET": 3,
+      "PEARL": 3
+    }
+  },
+  {
+    "id": "P-04",
+    "name": "夜爪·奥罗",
+    "title": "星穹占卜长老",
+    "points": 3,
+    "requirement": {
+      "VIOLET": 3,
+      "PEARL": 3,
+      "CRIMSON": 3
+    }
+  },
+  {
+    "id": "P-05",
+    "name": "银绒·雪团",
+    "title": "极光王庭特使",
+    "points": 3,
+    "requirement": {
+      "PEARL": 3,
+      "CRIMSON": 3,
+      "AZURE": 3
+    }
+  },
+  {
+    "id": "P-06",
+    "name": "赤鬃·烈阳",
+    "title": "冰火护卫统领",
+    "points": 3,
+    "requirement": {
+      "CRIMSON": 4,
+      "AZURE": 4
+    }
+  },
+  {
+    "id": "P-07",
+    "name": "蜜罐·温妮",
+    "title": "百川商会会长",
+    "points": 3,
+    "requirement": {
+      "AZURE": 4,
+      "EMERALD": 4
+    }
+  },
+  {
+    "id": "P-08",
+    "name": "墨玉·知秋",
+    "title": "皇家鉴宝熊猫",
+    "points": 3,
+    "requirement": {
+      "EMERALD": 4,
+      "VIOLET": 4
+    }
+  },
+  {
+    "id": "P-09",
+    "name": "幻瞳·露娜",
+    "title": "秘法珍藏公爵",
+    "points": 3,
+    "requirement": {
+      "VIOLET": 4,
+      "PEARL": 4
+    }
+  },
+  {
+    "id": "P-10",
+    "name": "金冕·雷恩",
+    "title": "蜜珀铸币司长",
+    "points": 3,
+    "requirement": {
+      "PEARL": 4,
+      "CRIMSON": 4
+    }
+  }
+]

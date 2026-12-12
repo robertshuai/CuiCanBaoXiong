@@ -1,0 +1,1027 @@
+[
+  {
+    "id": "T1-01",
+    "tier": 1,
+    "bonus": "CRIMSON",
+    "points": 0,
+    "cost": {
+      "AZURE": 3
+    },
+    "title": "莓果幼熊灶"
+  },
+  {
+    "id": "T1-02",
+    "tier": 1,
+    "bonus": "CRIMSON",
+    "points": 0,
+    "cost": {
+      "AZURE": 2,
+      "EMERALD": 1
+    },
+    "title": "红爪淘石溪"
+  },
+  {
+    "id": "T1-03",
+    "tier": 1,
+    "bonus": "CRIMSON",
+    "points": 0,
+    "cost": {
+      "AZURE": 1,
+      "EMERALD": 1,
+      "VIOLET": 1,
+      "PEARL": 1
+    },
+    "title": "暖洞采晶脉"
+  },
+  {
+    "id": "T1-04",
+    "tier": 1,
+    "bonus": "CRIMSON",
+    "points": 0,
+    "cost": {
+      "EMERALD": 2,
+      "VIOLET": 1,
+      "PEARL": 1
+    },
+    "title": "赤鬃分拣篮"
+  },
+  {
+    "id": "T1-05",
+    "tier": 1,
+    "bonus": "CRIMSON",
+    "points": 0,
+    "cost": {
+      "VIOLET": 2,
+      "PEARL": 2
+    },
+    "title": "树洞打磨台"
+  },
+  {
+    "id": "T1-06",
+    "tier": 1,
+    "bonus": "CRIMSON",
+    "points": 0,
+    "cost": {
+      "CRIMSON": 1,
+      "AZURE": 1,
+      "EMERALD": 2,
+      "VIOLET": 1
+    },
+    "title": "熔岩熊爪镐"
+  },
+  {
+    "id": "T1-07",
+    "tier": 1,
+    "bonus": "CRIMSON",
+    "points": 0,
+    "cost": {
+      "EMERALD": 3,
+      "PEARL": 1,
+      "CRIMSON": 1
+    },
+    "title": "蜜火精炼钵"
+  },
+  {
+    "id": "T1-08",
+    "tier": 1,
+    "bonus": "CRIMSON",
+    "points": 1,
+    "cost": {
+      "AZURE": 4
+    },
+    "title": "绯莓刻面坊"
+  },
+  {
+    "id": "T1-09",
+    "tier": 1,
+    "bonus": "AZURE",
+    "points": 0,
+    "cost": {
+      "EMERALD": 3
+    },
+    "title": "冰湾白熊灶"
+  },
+  {
+    "id": "T1-10",
+    "tier": 1,
+    "bonus": "AZURE",
+    "points": 0,
+    "cost": {
+      "EMERALD": 2,
+      "VIOLET": 1
+    },
+    "title": "雪爪捞晶滩"
+  },
+  {
+    "id": "T1-11",
+    "tier": 1,
+    "bonus": "AZURE",
+    "points": 0,
+    "cost": {
+      "EMERALD": 1,
+      "VIOLET": 1,
+      "PEARL": 1,
+      "CRIMSON": 1
+    },
+    "title": "浮冰采矿洞"
+  },
+  {
+    "id": "T1-12",
+    "tier": 1,
+    "bonus": "AZURE",
+    "points": 0,
+    "cost": {
+      "VIOLET": 2,
+      "PEARL": 1,
+      "CRIMSON": 1
+    },
+    "title": "海风分拣篓"
+  },
+  {
+    "id": "T1-13",
+    "tier": 1,
+    "bonus": "AZURE",
+    "points": 0,
+    "cost": {
+      "PEARL": 2,
+      "CRIMSON": 2
+    },
+    "title": "冰屋打磨台"
+  },
+  {
+    "id": "T1-14",
+    "tier": 1,
+    "bonus": "AZURE",
+    "points": 0,
+    "cost": {
+      "AZURE": 1,
+      "EMERALD": 1,
+      "VIOLET": 2,
+      "PEARL": 1
+    },
+    "title": "鲸歌破冰镐"
+  },
+  {
+    "id": "T1-15",
+    "tier": 1,
+    "bonus": "AZURE",
+    "points": 0,
+    "cost": {
+      "VIOLET": 3,
+      "CRIMSON": 1,
+      "AZURE": 1
+    },
+    "title": "寒潮精炼钵"
+  },
+  {
+    "id": "T1-16",
+    "tier": 1,
+    "bonus": "AZURE",
+    "points": 1,
+    "cost": {
+      "EMERALD": 4
+    },
+    "title": "冰海刻面坊"
+  },
+  {
+    "id": "T1-17",
+    "tier": 1,
+    "bonus": "EMERALD",
+    "points": 0,
+    "cost": {
+      "VIOLET": 3
+    },
+    "title": "竹林团子灶"
+  },
+  {
+    "id": "T1-18",
+    "tier": 1,
+    "bonus": "EMERALD",
+    "points": 0,
+    "cost": {
+      "VIOLET": 2,
+      "PEARL": 1
+    },
+    "title": "青爪拾玉涧"
+  },
+  {
+    "id": "T1-19",
+    "tier": 1,
+    "bonus": "EMERALD",
+    "points": 0,
+    "cost": {
+      "VIOLET": 1,
+      "PEARL": 1,
+      "CRIMSON": 1,
+      "AZURE": 1
+    },
+    "title": "幽篁采晶脉"
+  },
+  {
+    "id": "T1-20",
+    "tier": 1,
+    "bonus": "EMERALD",
+    "points": 0,
+    "cost": {
+      "PEARL": 2,
+      "CRIMSON": 1,
+      "AZURE": 1
+    },
+    "title": "竹篓分拣棚"
+  },
+  {
+    "id": "T1-21",
+    "tier": 1,
+    "bonus": "EMERALD",
+    "points": 0,
+    "cost": {
+      "CRIMSON": 2,
+      "AZURE": 2
+    },
+    "title": "树荫打磨台"
+  },
+  {
+    "id": "T1-22",
+    "tier": 1,
+    "bonus": "EMERALD",
+    "points": 0,
+    "cost": {
+      "EMERALD": 1,
+      "VIOLET": 1,
+      "PEARL": 2,
+      "CRIMSON": 1
+    },
+    "title": "春笋掘石镐"
+  },
+  {
+    "id": "T1-23",
+    "tier": 1,
+    "bonus": "EMERALD",
+    "points": 0,
+    "cost": {
+      "PEARL": 3,
+      "AZURE": 1,
+      "EMERALD": 1
+    },
+    "title": "甘露精炼钵"
+  },
+  {
+    "id": "T1-24",
+    "tier": 1,
+    "bonus": "EMERALD",
+    "points": 1,
+    "cost": {
+      "VIOLET": 4
+    },
+    "title": "翠竹刻面坊"
+  },
+  {
+    "id": "T1-25",
+    "tier": 1,
+    "bonus": "VIOLET",
+    "points": 0,
+    "cost": {
+      "PEARL": 3
+    },
+    "title": "星夜幻熊灶"
+  },
+  {
+    "id": "T1-26",
+    "tier": 1,
+    "bonus": "VIOLET",
+    "points": 0,
+    "cost": {
+      "PEARL": 2,
+      "CRIMSON": 1
+    },
+    "title": "紫爪寻晶谷"
+  },
+  {
+    "id": "T1-27",
+    "tier": 1,
+    "bonus": "VIOLET",
+    "points": 0,
+    "cost": {
+      "PEARL": 1,
+      "CRIMSON": 1,
+      "AZURE": 1,
+      "EMERALD": 1
+    },
+    "title": "暮光采矿洞"
+  },
+  {
+    "id": "T1-28",
+    "tier": 1,
+    "bonus": "VIOLET",
+    "points": 0,
+    "cost": {
+      "CRIMSON": 2,
+      "AZURE": 1,
+      "EMERALD": 1
+    },
+    "title": "星尘分拣台"
+  },
+  {
+    "id": "T1-29",
+    "tier": 1,
+    "bonus": "VIOLET",
+    "points": 0,
+    "cost": {
+      "AZURE": 2,
+      "EMERALD": 2
+    },
+    "title": "梦境打磨室"
+  },
+  {
+    "id": "T1-30",
+    "tier": 1,
+    "bonus": "VIOLET",
+    "points": 0,
+    "cost": {
+      "VIOLET": 1,
+      "PEARL": 1,
+      "CRIMSON": 2,
+      "AZURE": 1
+    },
+    "title": "陨星碎石镐"
+  },
+  {
+    "id": "T1-31",
+    "tier": 1,
+    "bonus": "VIOLET",
+    "points": 0,
+    "cost": {
+      "CRIMSON": 3,
+      "EMERALD": 1,
+      "VIOLET": 1
+    },
+    "title": "夜露精炼钵"
+  },
+  {
+    "id": "T1-32",
+    "tier": 1,
+    "bonus": "VIOLET",
+    "points": 1,
+    "cost": {
+      "PEARL": 4
+    },
+    "title": "星紫刻面坊"
+  },
+  {
+    "id": "T1-33",
+    "tier": 1,
+    "bonus": "PEARL",
+    "points": 0,
+    "cost": {
+      "CRIMSON": 3
+    },
+    "title": "雪峰银熊灶"
+  },
+  {
+    "id": "T1-34",
+    "tier": 1,
+    "bonus": "PEARL",
+    "points": 0,
+    "cost": {
+      "CRIMSON": 2,
+      "AZURE": 1
+    },
+    "title": "白爪掬月泉"
+  },
+  {
+    "id": "T1-35",
+    "tier": 1,
+    "bonus": "PEARL",
+    "points": 0,
+    "cost": {
+      "CRIMSON": 1,
+      "AZURE": 1,
+      "EMERALD": 1,
+      "VIOLET": 1
+    },
+    "title": "霜华采晶脉"
+  },
+  {
+    "id": "T1-36",
+    "tier": 1,
+    "bonus": "PEARL",
+    "points": 0,
+    "cost": {
+      "AZURE": 2,
+      "EMERALD": 1,
+      "VIOLET": 1
+    },
+    "title": "云绒分拣台"
+  },
+  {
+    "id": "T1-37",
+    "tier": 1,
+    "bonus": "PEARL",
+    "points": 0,
+    "cost": {
+      "EMERALD": 2,
+      "VIOLET": 2
+    },
+    "title": "冰镜打磨室"
+  },
+  {
+    "id": "T1-38",
+    "tier": 1,
+    "bonus": "PEARL",
+    "points": 0,
+    "cost": {
+      "PEARL": 1,
+      "CRIMSON": 1,
+      "AZURE": 2,
+      "EMERALD": 1
+    },
+    "title": "寒月开山镐"
+  },
+  {
+    "id": "T1-39",
+    "tier": 1,
+    "bonus": "PEARL",
+    "points": 0,
+    "cost": {
+      "AZURE": 3,
+      "VIOLET": 1,
+      "PEARL": 1
+    },
+    "title": "琼浆精炼钵"
+  },
+  {
+    "id": "T1-40",
+    "tier": 1,
+    "bonus": "PEARL",
+    "points": 1,
+    "cost": {
+      "CRIMSON": 4
+    },
+    "title": "霜月刻面坊"
+  },
+  {
+    "id": "T2-01",
+    "tier": 2,
+    "bonus": "CRIMSON",
+    "points": 1,
+    "cost": {
+      "CRIMSON": 2,
+      "AZURE": 3,
+      "EMERALD": 2
+    },
+    "title": "棕熊熔晶炉"
+  },
+  {
+    "id": "T2-02",
+    "tier": 2,
+    "bonus": "CRIMSON",
+    "points": 1,
+    "cost": {
+      "AZURE": 3,
+      "VIOLET": 2,
+      "PEARL": 3
+    },
+    "title": "红莓木筏队"
+  },
+  {
+    "id": "T2-03",
+    "tier": 2,
+    "bonus": "CRIMSON",
+    "points": 2,
+    "cost": {
+      "AZURE": 5
+    },
+    "title": "赤掌雕琢屋"
+  },
+  {
+    "id": "T2-04",
+    "tier": 2,
+    "bonus": "CRIMSON",
+    "points": 2,
+    "cost": {
+      "EMERALD": 5,
+      "VIOLET": 3
+    },
+    "title": "暖阳熊商会"
+  },
+  {
+    "id": "T2-05",
+    "tier": 2,
+    "bonus": "CRIMSON",
+    "points": 2,
+    "cost": {
+      "EMERALD": 4,
+      "VIOLET": 2,
+      "PEARL": 1
+    },
+    "title": "绯晶拍卖行"
+  },
+  {
+    "id": "T2-06",
+    "tier": 2,
+    "bonus": "CRIMSON",
+    "points": 3,
+    "cost": {
+      "CRIMSON": 6
+    },
+    "title": "烈焰熊爪冠"
+  },
+  {
+    "id": "T2-07",
+    "tier": 2,
+    "bonus": "AZURE",
+    "points": 1,
+    "cost": {
+      "AZURE": 2,
+      "EMERALD": 3,
+      "VIOLET": 2
+    },
+    "title": "白熊熔冰炉"
+  },
+  {
+    "id": "T2-08",
+    "tier": 2,
+    "bonus": "AZURE",
+    "points": 1,
+    "cost": {
+      "EMERALD": 3,
+      "PEARL": 2,
+      "CRIMSON": 3
+    },
+    "title": "破冰商船队"
+  },
+  {
+    "id": "T2-09",
+    "tier": 2,
+    "bonus": "AZURE",
+    "points": 2,
+    "cost": {
+      "EMERALD": 5
+    },
+    "title": "沧澜雕琢屋"
+  },
+  {
+    "id": "T2-10",
+    "tier": 2,
+    "bonus": "AZURE",
+    "points": 2,
+    "cost": {
+      "VIOLET": 5,
+      "PEARL": 3
+    },
+    "title": "北极熊商会"
+  },
+  {
+    "id": "T2-11",
+    "tier": 2,
+    "bonus": "AZURE",
+    "points": 2,
+    "cost": {
+      "VIOLET": 4,
+      "PEARL": 2,
+      "CRIMSON": 1
+    },
+    "title": "蓝湾拍卖行"
+  },
+  {
+    "id": "T2-12",
+    "tier": 2,
+    "bonus": "AZURE",
+    "points": 3,
+    "cost": {
+      "AZURE": 6
+    },
+    "title": "瀚海熊爪冠"
+  },
+  {
+    "id": "T2-13",
+    "tier": 2,
+    "bonus": "EMERALD",
+    "points": 1,
+    "cost": {
+      "EMERALD": 2,
+      "VIOLET": 3,
+      "PEARL": 2
+    },
+    "title": "熊猫炼玉炉"
+  },
+  {
+    "id": "T2-14",
+    "tier": 2,
+    "bonus": "EMERALD",
+    "points": 1,
+    "cost": {
+      "VIOLET": 3,
+      "CRIMSON": 2,
+      "AZURE": 3
+    },
+    "title": "竹筏漂流队"
+  },
+  {
+    "id": "T2-15",
+    "tier": 2,
+    "bonus": "EMERALD",
+    "points": 2,
+    "cost": {
+      "VIOLET": 5
+    },
+    "title": "翡翠雕琢屋"
+  },
+  {
+    "id": "T2-16",
+    "tier": 2,
+    "bonus": "EMERALD",
+    "points": 2,
+    "cost": {
+      "PEARL": 5,
+      "CRIMSON": 3
+    },
+    "title": "万竹熊商会"
+  },
+  {
+    "id": "T2-17",
+    "tier": 2,
+    "bonus": "EMERALD",
+    "points": 2,
+    "cost": {
+      "PEARL": 4,
+      "CRIMSON": 2,
+      "AZURE": 1
+    },
+    "title": "翠谷拍卖行"
+  },
+  {
+    "id": "T2-18",
+    "tier": 2,
+    "bonus": "EMERALD",
+    "points": 3,
+    "cost": {
+      "EMERALD": 6
+    },
+    "title": "森罗熊爪冠"
+  },
+  {
+    "id": "T2-19",
+    "tier": 2,
+    "bonus": "VIOLET",
+    "points": 1,
+    "cost": {
+      "VIOLET": 2,
+      "PEARL": 3,
+      "CRIMSON": 2
+    },
+    "title": "占星炼晶炉"
+  },
+  {
+    "id": "T2-20",
+    "tier": 2,
+    "bonus": "VIOLET",
+    "points": 1,
+    "cost": {
+      "PEARL": 3,
+      "AZURE": 2,
+      "EMERALD": 3
+    },
+    "title": "夜航飞艇队"
+  },
+  {
+    "id": "T2-21",
+    "tier": 2,
+    "bonus": "VIOLET",
+    "points": 2,
+    "cost": {
+      "PEARL": 5
+    },
+    "title": "紫曜雕琢屋"
+  },
+  {
+    "id": "T2-22",
+    "tier": 2,
+    "bonus": "VIOLET",
+    "points": 2,
+    "cost": {
+      "CRIMSON": 5,
+      "AZURE": 3
+    },
+    "title": "星穹熊商会"
+  },
+  {
+    "id": "T2-23",
+    "tier": 2,
+    "bonus": "VIOLET",
+    "points": 2,
+    "cost": {
+      "CRIMSON": 4,
+      "AZURE": 2,
+      "EMERALD": 1
+    },
+    "title": "暮色拍卖行"
+  },
+  {
+    "id": "T2-24",
+    "tier": 2,
+    "bonus": "VIOLET",
+    "points": 3,
+    "cost": {
+      "VIOLET": 6
+    },
+    "title": "幻夜熊爪冠"
+  },
+  {
+    "id": "T2-25",
+    "tier": 2,
+    "bonus": "PEARL",
+    "points": 1,
+    "cost": {
+      "PEARL": 2,
+      "CRIMSON": 3,
+      "AZURE": 2
+    },
+    "title": "银熊凝月炉"
+  },
+  {
+    "id": "T2-26",
+    "tier": 2,
+    "bonus": "PEARL",
+    "points": 1,
+    "cost": {
+      "CRIMSON": 3,
+      "EMERALD": 2,
+      "VIOLET": 3
+    },
+    "title": "雪橇远征队"
+  },
+  {
+    "id": "T2-27",
+    "tier": 2,
+    "bonus": "PEARL",
+    "points": 2,
+    "cost": {
+      "CRIMSON": 5
+    },
+    "title": "白玉雕琢屋"
+  },
+  {
+    "id": "T2-28",
+    "tier": 2,
+    "bonus": "PEARL",
+    "points": 2,
+    "cost": {
+      "AZURE": 5,
+      "EMERALD": 3
+    },
+    "title": "银月熊商会"
+  },
+  {
+    "id": "T2-29",
+    "tier": 2,
+    "bonus": "PEARL",
+    "points": 2,
+    "cost": {
+      "AZURE": 4,
+      "EMERALD": 2,
+      "VIOLET": 1
+    },
+    "title": "极光拍卖行"
+  },
+  {
+    "id": "T2-30",
+    "tier": 2,
+    "bonus": "PEARL",
+    "points": 3,
+    "cost": {
+      "PEARL": 6
+    },
+    "title": "皎月熊爪冠"
+  },
+  {
+    "id": "T3-01",
+    "tier": 3,
+    "bonus": "CRIMSON",
+    "points": 3,
+    "cost": {
+      "AZURE": 3,
+      "EMERALD": 3,
+      "VIOLET": 5,
+      "PEARL": 3
+    },
+    "title": "火山巨熊炉"
+  },
+  {
+    "id": "T3-02",
+    "tier": 3,
+    "bonus": "CRIMSON",
+    "points": 4,
+    "cost": {
+      "PEARL": 7
+    },
+    "title": "绯红长老殿"
+  },
+  {
+    "id": "T3-03",
+    "tier": 3,
+    "bonus": "CRIMSON",
+    "points": 4,
+    "cost": {
+      "CRIMSON": 3,
+      "PEARL": 6,
+      "AZURE": 3
+    },
+    "title": "赤冕皇家库"
+  },
+  {
+    "id": "T3-04",
+    "tier": 3,
+    "bonus": "CRIMSON",
+    "points": 5,
+    "cost": {
+      "AZURE": 7,
+      "CRIMSON": 3
+    },
+    "title": "炽阳熊王冕"
+  },
+  {
+    "id": "T3-05",
+    "tier": 3,
+    "bonus": "AZURE",
+    "points": 3,
+    "cost": {
+      "EMERALD": 3,
+      "VIOLET": 3,
+      "PEARL": 5,
+      "CRIMSON": 3
+    },
+    "title": "深海巨熊炉"
+  },
+  {
+    "id": "T3-06",
+    "tier": 3,
+    "bonus": "AZURE",
+    "points": 4,
+    "cost": {
+      "CRIMSON": 7
+    },
+    "title": "蔚蓝长老殿"
+  },
+  {
+    "id": "T3-07",
+    "tier": 3,
+    "bonus": "AZURE",
+    "points": 4,
+    "cost": {
+      "AZURE": 3,
+      "CRIMSON": 6,
+      "EMERALD": 3
+    },
+    "title": "冰洋皇家库"
+  },
+  {
+    "id": "T3-08",
+    "tier": 3,
+    "bonus": "AZURE",
+    "points": 5,
+    "cost": {
+      "EMERALD": 7,
+      "AZURE": 3
+    },
+    "title": "极海熊王冕"
+  },
+  {
+    "id": "T3-09",
+    "tier": 3,
+    "bonus": "EMERALD",
+    "points": 3,
+    "cost": {
+      "VIOLET": 3,
+      "PEARL": 3,
+      "CRIMSON": 5,
+      "AZURE": 3
+    },
+    "title": "云林巨熊炉"
+  },
+  {
+    "id": "T3-10",
+    "tier": 3,
+    "bonus": "EMERALD",
+    "points": 4,
+    "cost": {
+      "AZURE": 7
+    },
+    "title": "翡翠长老殿"
+  },
+  {
+    "id": "T3-11",
+    "tier": 3,
+    "bonus": "EMERALD",
+    "points": 4,
+    "cost": {
+      "EMERALD": 3,
+      "AZURE": 6,
+      "VIOLET": 3
+    },
+    "title": "竹海皇家库"
+  },
+  {
+    "id": "T3-12",
+    "tier": 3,
+    "bonus": "EMERALD",
+    "points": 5,
+    "cost": {
+      "VIOLET": 7,
+      "EMERALD": 3
+    },
+    "title": "森语熊王冕"
+  },
+  {
+    "id": "T3-13",
+    "tier": 3,
+    "bonus": "VIOLET",
+    "points": 3,
+    "cost": {
+      "PEARL": 3,
+      "CRIMSON": 3,
+      "AZURE": 5,
+      "EMERALD": 3
+    },
+    "title": "星河巨熊炉"
+  },
+  {
+    "id": "T3-14",
+    "tier": 3,
+    "bonus": "VIOLET",
+    "points": 4,
+    "cost": {
+      "EMERALD": 7
+    },
+    "title": "紫微长老殿"
+  },
+  {
+    "id": "T3-15",
+    "tier": 3,
+    "bonus": "VIOLET",
+    "points": 4,
+    "cost": {
+      "VIOLET": 3,
+      "EMERALD": 6,
+      "PEARL": 3
+    },
+    "title": "极夜皇家库"
+  },
+  {
+    "id": "T3-16",
+    "tier": 3,
+    "bonus": "VIOLET",
+    "points": 5,
+    "cost": {
+      "PEARL": 7,
+      "VIOLET": 3
+    },
+    "title": "星穹熊王冕"
+  },
+  {
+    "id": "T3-17",
+    "tier": 3,
+    "bonus": "PEARL",
+    "points": 3,
+    "cost": {
+      "CRIMSON": 3,
+      "AZURE": 3,
+      "EMERALD": 5,
+      "VIOLET": 3
+    },
+    "title": "冰冠巨熊炉"
+  },
+  {
+    "id": "T3-18",
+    "tier": 3,
+    "bonus": "PEARL",
+    "points": 4,
+    "cost": {
+      "VIOLET": 7
+    },
+    "title": "银月长老殿"
+  },
+  {
+    "id": "T3-19",
+    "tier": 3,
+    "bonus": "PEARL",
+    "points": 4,
+    "cost": {
+      "PEARL": 3,
+      "VIOLET": 6,
+      "CRIMSON": 3
+    },
+    "title": "雪域皇家库"
+  },
+  {
+    "id": "T3-20",
+    "tier": 3,
+    "bonus": "PEARL",
+    "points": 5,
+    "cost": {
+      "CRIMSON": 7,
+      "PEARL": 3
+    },
+    "title": "晨曦熊王冕"
+  }
+]

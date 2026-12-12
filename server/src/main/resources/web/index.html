@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>璀璨宝熊 · 宝熊王国寻晶桌游</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <img src="icon-192.png" alt="璀璨宝熊" class="brand-logo" />
+        <span>璀璨宝熊</span>
+        <span id="connBadge" class="badge badge-muted">未连接</span>
+      </div>
+      <div class="topbar-actions">
+        <button id="btnRules" class="btn btn-ghost">王国图鉴与规则</button>
+        <button id="btnLeave" class="btn btn-danger hidden">离开房间</button>
+      </div>
+    </header>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <!-- Home / Lobby View -->
+    <main id="lobbyView" class="container">
+      <section class="hero-banner card-panel">
+        <img src="icon-192.png" alt="璀璨宝熊" class="hero-icon" />
+        <div>
+          <h1 class="hero-title">璀璨宝熊</h1>
+          <p class="hero-sub">2~6 人宝熊王国宝石经营桌游 · 见习熊/熊大师 AI 陪玩 · Web 与 Android 跨端同局</p>
+          <div id="heroGemLegend" class="cost-list" style="margin-top:8px;"></div>
+        </div>
+      </section>
+
+      <section id="connectPanel" class="card-panel">
+        <h2>创建宝熊房间（支持 2~6 人 & AI 宝熊陪玩）</h2>
+        <div class="form-row">
+          <label>宝熊昵称
+            <input id="playerNameInput" type="text" maxlength="16" value="寻宝小熊" />
+          </label>
+          <label>人数上限
+            <select id="maxPlayersSelect">
+              <option value="2">2 熊局</option>
+              <option value="3">3 熊局</option>
+              <option value="4" selected>4 熊局</option>
+              <option value="5">5 熊扩展局</option>
+              <option value="6">6 熊扩展局</option>
+            </select>
+          </label>
+          <label>房间类型
+            <select id="roomPublicSelect">
+              <option value="true" selected>公开窝（大厅免码一键入座）</option>
+              <option value="false">私密窝（需 6 位加入码）</option>
+            </select>
+          </label>
+          <label>WebSocket 地址
+            <input id="wsUrlInput" type="text" />
+          </label>
+        </div>
+        <div class="btn-row">
+          <button id="btnCreateRoom" class="btn btn-primary">创建宝熊房间</button>
+          <button id="btnRefreshRooms" class="btn btn-secondary">刷新房间大厅</button>
+        </div>
+      </section>
+
+      <section id="joinPanel" class="card-panel">
+        <h3>宝熊大厅 / 加入房间</h3>
+        <div id="roomListBox" class="room-list" style="margin-bottom:12px;"></div>
+        <div class="form-row">
+          <label>房间号
+            <input id="joinRoomIdInput" type="text" maxlength="8" placeholder="例如 A2B4" />
+          </label>
+          <label>加入码（公开窝可留空）
+            <input id="joinCodeInput" type="text" maxlength="8" placeholder="私密窝必填" />
+          </label>
+        </div>
+        <div class="btn-row">
+          <button id="btnJoinRoom" class="btn btn-primary">加入房间</button>
+          <button id="btnRejoinLast" class="btn btn-secondary hidden">断线重连上一局</button>
+        </div>
+      </section>
+
+      <section id="waitingPanel" class="card-panel hidden">
+        <h2>宝熊集结厅 · <span id="lobbyRoomId"></span></h2>
+        <div id="joinCodeBox" class="join-info"></div>
+        <div id="hostRoomControls" class="host-controls hidden">
+          <div class="btn-row">
+            <button id="btnAddAiNormal" class="btn btn-secondary">+ 添加见习熊 AI</button>
+            <button id="btnAddAiHard" class="btn btn-secondary">+ 添加熊大师 AI</button>
+            <select id="lobbyMaxPlayersSelect" class="inline-select">
+              <option value="2">上限 2 人</option>
+              <option value="3">上限 3 人</option>
+              <option value="4">上限 4 人</option>
+              <option value="5">上限 5 人</option>
+              <option value="6">上限 6 人</option>
+            </select>
+            <select id="lobbyPublicSelect" class="inline-select">
+              <option value="true">公开窝（免码）</option>
+              <option value="false">私密窝（需码）</option>
+            </select>
+          </div>
+        </div>
+        <div id="seatsList" class="seats-list"></div>
+        <div class="btn-row">
+          <button id="btnStartGame" class="btn btn-primary" disabled>开启宝熊寻晶之旅（需至少2位玩家/AI）</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Game Board View -->
+    <main id="boardView" class="board-layout hidden">
+      <div id="turnBanner" class="turn-banner">等待状态同步...</div>
+      <div id="disconnectBanner" class="disconnect-banner hidden"></div>
+
+      <!-- Compact Multi-Player Opponents Strip -->
+      <section class="section-box">
+        <div class="section-title">同桌宝熊概览（高亮为当前行动者）</div>
+        <div id="opponentsStrip" class="opponents-strip"></div>
+      </section>
+
+      <div class="board-grid">
+        <div class="board-left">
+          <section class="section-box">
+            <div class="section-title">宝熊贵宾（产业永久折扣达标自动/自选来访）</div>
+            <div id="patronsRow" class="patrons-row"></div>
+          </section>
+
+          <section class="section-box">
+            <div class="section-title">宝熊产业市场（右上角显示「可买」或「差X」，点击查看实付明细）</div>
+            <div id="marketGrid" class="market-grid"></div>
+          </section>
+        </div>
+
+        <aside class="board-right">
+          <section class="section-box">
+            <div class="section-title">宝熊矿脉供应池（点击宝晶采集）</div>
+            <div id="supplyList" class="supply-list"></div>
+            <div id="gemSelectionBox" class="selection-box">
+              <div id="gemSelectionText" class="muted">点击宝晶采集：拿3色不同，或同色2枚（库存≥4）</div>
+              <div class="btn-row">
+                <button id="btnConfirmGems" class="btn btn-primary" disabled>确认采集</button>
+                <button id="btnClearGems" class="btn btn-ghost">清空</button>
+                <button id="btnPassTurn" class="btn btn-secondary">无动作跳过</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="section-box">
+            <div class="section-title">宝熊王国动态</div>
+            <div id="actionLogBox" class="action-log-box"></div>
+          </section>
+        </aside>
+      </div>
+
+      <section class="section-box self-bar">
+        <div class="self-header">
+          <strong>我的宝熊匣 · <span id="selfName"></span>（<span id="selfScore">0</span> 分 · 产业 <span id="selfPurchased">0</span> 张 · 晶币 <span id="selfTokenCount">0</span>/10）</strong>
+          <span id="lastActionText" class="muted"></span>
+        </div>
+        <div id="selfTokensRow" class="tokens-row"></div>
+        <div class="section-title" style="margin-top:8px;">我的预留产业牌（最多3张，点击可购买）</div>
+        <div id="selfReservedRow" class="reserved-row"></div>
+      </section>
+    </main>
+
+    <!-- Card Detail / Buy / Reserve Modal -->
+    <div id="cardModal" class="modal hidden">
+      <div class="modal-card">
+        <h3 id="modalCardTitle">产业牌详情</h3>
+        <div id="modalCardBody"></div>
+        <div class="btn-row">
+          <button id="btnModalBuy" class="btn btn-primary">购买产业</button>
+          <button id="btnModalReserve" class="btn btn-secondary">预留此牌</button>
+          <button id="btnModalClose" class="btn btn-ghost">取消</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Discard >10 Tokens Modal -->
+    <div id="discardModal" class="modal hidden">
+      <div class="modal-card">
+        <h3>宝晶储量超出熊袋上限（10枚）</h3>
+        <p id="discardPrompt"></p>
+        <div id="discardControls" class="discard-controls"></div>
+        <div class="btn-row">
+          <button id="btnConfirmDiscard" class="btn btn-primary" disabled>确认退还</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Select Patron Modal -->
+    <div id="patronModal" class="modal hidden">
+      <div class="modal-card">
+        <h3>邀请一位宝熊贵宾</h3>
+        <p>你的产业永久折扣同时赢得多位宝熊贵宾青睐，本回合请选择接待其中一位：</p>
+        <div id="patronChoices" class="patron-choices"></div>
+      </div>
+    </div>
+
+    <!-- Game Over Modal -->
+    <div id="gameOverModal" class="modal hidden">
+      <div class="modal-card">
+        <h2 id="gameOverTitle">对局结束</h2>
+        <div id="gameOverBody"></div>
+        <div class="btn-row">
+          <button id="btnRematch" class="btn btn-primary">再来一局</button>
+          <button id="btnGameOverLeave" class="btn btn-ghost">返回大厅</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rules Modal -->
+    <div id="rulesModal" class="modal hidden">
+      <div class="modal-card modal-wide">
+        <h3>璀璨宝熊 · 宝熊王国图鉴与 2~6 人规则</h3>
+        <ul>
+          <li><strong>六大宝晶与三级产业</strong>：
+            <br/>· 五色宝晶：<strong>绯莓晶</strong>、<strong>冰海晶</strong>、<strong>翠竹晶</strong>、<strong>星紫晶</strong>、<strong>霜月晶</strong>
+            <br/>· 万能货币：<strong>蜜珀金</strong>（熊爪金珀币，预留卡牌时获赠，可抵任意宝晶）
+            <br/>· 三级产业：<strong>1级·采掘熊洞</strong>（40张）、<strong>2级·宝熊工坊</strong>（30张）、<strong>3级·皇室熊殿</strong>（20张）
+            <br/>· 十大宝熊贵宾：铁掌·布朗、白浪·诺亚、滚滚·青筠、夜爪·奥罗等 10 位熊族名流（每位 +3 分）
+          </li>
+          <li><strong>人数与资源自动缩放</strong>：
+            <br/>· 2人：每色4枚、蜜珀金5枚、宝熊贵宾3位、每级翻开4张
+            <br/>· 3人：每色5枚、蜜珀金5枚、宝熊贵宾4位、每级翻开4张
+            <br/>· 4人：每色7枚、蜜珀金5枚、宝熊贵宾5位、每级翻开4张
+            <br/>· 5人：每色8枚、蜜珀金6枚、宝熊贵宾6位、每级翻开5张
+            <br/>· 6人：每色10枚、蜜珀金7枚、宝熊贵宾7位、每级翻开5张
+          </li>
+          <li><strong>AI 宝熊陪玩</strong>：房主可在集结厅自由添加「见习熊 AI」（憨憨棕熊、贪吃蜜熊等）或「熊大师 AI」（精算熊猫、极光熊王等），支持 1 名真人 + 多名 AI 宝熊单机畅玩。</li>
+          <li><strong>主动作（四选一）</strong>：① 拿3种不同色宝晶（不足3色拿尽可用）；② 拿同色2枚（拿前库存≥4）；③ 预留公开牌或盲留牌顶（上限3张，有蜜珀金+1）；④ 购买公开牌或预留牌（先扣永久折扣，再花对应宝晶，不足用蜜珀金补足）。</li>
+          <li><strong>回合结束与熊王加冕</strong>：晶币超10枚须自选退还；达标宝熊贵宾自动或自选来访（每回合最多1位）。任一方达15分后打完当前轮确保所有座位行动次数相同；按总分高、已购产业牌少排序加冕璀璨熊王。</li>
+        </ul>
+        <div class="btn-row">
+          <button id="btnCloseRules" class="btn btn-primary">知道了</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

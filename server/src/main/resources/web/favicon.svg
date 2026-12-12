@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0A1628"/>
+    </radialGradient>
+    <linearGradient id="bear" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E4A85B"/>
+      <stop offset="100%" stop-color="#B97B35"/>
+    </linearGradient>
+    <linearGradient id="crown" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="gem" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="50%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)" stroke="#F59E0B" stroke-width="2" stroke-opacity="0.6"/>
+  <!-- Upright oblong chubby bear ears -->
+  <rect x="16" y="7" width="8" height="15" rx="4" fill="url(#bear)" transform="rotate(-10 20 14)"/>
+  <rect x="40" y="7" width="8" height="15" rx="4" fill="url(#bear)" transform="rotate(10 44 14)"/>
+  <!-- Royal Gem Crown -->
+  <polygon points="23,14 25,6 29,11 32,4 35,11 39,6 41,14" fill="url(#crown)" stroke="#78350F" stroke-width="0.9"/>
+  <circle cx="32" cy="10.5" r="1.6" fill="#E11D48"/>
+  <!-- Pear-shaped chubby head -->
+  <ellipse cx="32" cy="27" rx="15" ry="13" fill="url(#bear)"/>
+  <ellipse cx="32" cy="36" rx="20" ry="14" fill="url(#bear)"/>
+  <!-- Twin tall white oval eye patches -->
+  <ellipse cx="26" cy="24" rx="5.5" ry="7.2" fill="#FFFBEB"/>
+  <ellipse cx="38" cy="24" rx="5.5" ry="7.2" fill="#FFFBEB"/>
+  <!-- Excited aqua-ringed cross-eyed gaze -->
+  <circle cx="27.5" cy="26.5" r="2.8" fill="#5EEAD4"/>
+  <circle cx="36.5" cy="26.5" r="2.8" fill="#5EEAD4"/>
+  <circle cx="27.8" cy="26.7" r="1.8" fill="#0F172A"/>
+  <circle cx="36.2" cy="26.7" r="1.8" fill="#0F172A"/>
+  <circle cx="27.2" cy="26.0" r="0.6" fill="#FFF"/>
+  <circle cx="35.6" cy="26.0" r="0.6" fill="#FFF"/>
+  <!-- Wide greyish-taupe muzzle & ecstatic open grin -->
+  <ellipse cx="32" cy="38.5" rx="15" ry="9.5" fill="#9C8279"/>
+  <path d="M22,38.5 L42,38.5 C41,47 23,47 22,38.5 Z" fill="#4C1D24"/>
+  <path d="M24,39.5 L40,39.5" stroke="#E2E8F0" stroke-width="1.6" stroke-dasharray="2.2,1.2"/>
+  <!-- Big slate-blue-grey oval nose -->
+  <ellipse cx="32" cy="32.5" rx="6.8" ry="3.5" fill="#64748B"/>
+  <!-- Dazzling Gem held below -->
+  <polygon points="24,49 40,49 45,54 32,62 19,54" fill="url(#gem)" stroke="#FFF" stroke-width="1" stroke-opacity="0.75"/>
+</svg>
